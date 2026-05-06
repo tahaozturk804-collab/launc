@@ -1,0 +1,63 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Color x:Key="BgDeepColor">#0B0E14</Color>
+    <Color x:Key="BgCardColor">#1A1F2E</Color>
+    <Color x:Key="BgHoverColor">#1F2535</Color>
+    <Color x:Key="PurpleColor">#8A4FFF</Color>
+    <Color x:Key="OrangeColor">#FF6A00</Color>
+    <Color x:Key="TextPrimaryColor">#FFFFFF</Color>
+    <Color x:Key="TextSecondaryColor">#A0A8C0</Color>
+    <Color x:Key="TextMutedColor">#505878</Color>
+    <Color x:Key="BorderSubtleColor">#252D40</Color>
+    <Color x:Key="BorderGlowPurpleColor">#4A2B99</Color>
+
+    <SolidColorBrush x:Key="BgDeep"           Color="{StaticResource BgDeepColor}"/>
+    <SolidColorBrush x:Key="BgCard"           Color="{StaticResource BgCardColor}"/>
+    <SolidColorBrush x:Key="BgHover"          Color="{StaticResource BgHoverColor}"/>
+    <SolidColorBrush x:Key="Purple"           Color="{StaticResource PurpleColor}"/>
+    <SolidColorBrush x:Key="Orange"           Color="{StaticResource OrangeColor}"/>
+    <SolidColorBrush x:Key="TextPrimary"      Color="{StaticResource TextPrimaryColor}"/>
+    <SolidColorBrush x:Key="TextSecondary"    Color="{StaticResource TextSecondaryColor}"/>
+    <SolidColorBrush x:Key="TextMuted"        Color="{StaticResource TextMutedColor}"/>
+    <SolidColorBrush x:Key="BorderSubtle"     Color="{StaticResource BorderSubtleColor}"/>
+    <SolidColorBrush x:Key="BorderGlowPurple" Color="{StaticResource BorderGlowPurpleColor}"/>
+
+    <LinearGradientBrush x:Key="GradientPurpleOrange" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#8A4FFF" Offset="0"/>
+        <GradientStop Color="#FF6A00" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="GradientBgVertical" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#0B0E14" Offset="0"/>
+        <GradientStop Color="#0F1320" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="GradientPlayBtn" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#7B3FEF" Offset="0"/>
+        <GradientStop Color="#9B5FFF" Offset="1"/>
+    </LinearGradientBrush>
+
+    <RadialGradientBrush x:Key="GlowPurple" Center="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+        <GradientStop Color="#558A4FFF" Offset="0"/>
+        <GradientStop Color="#008A4FFF" Offset="1"/>
+    </RadialGradientBrush>
+
+    <RadialGradientBrush x:Key="GlowOrange" Center="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+        <GradientStop Color="#55FF6A00" Offset="0"/>
+        <GradientStop Color="#00FF6A00" Offset="1"/>
+    </RadialGradientBrush>
+
+    <DropShadowEffect x:Key="PurpleGlowEffect"
+                      Color="#8A4FFF"
+                      BlurRadius="20"
+                      ShadowDepth="0"
+                      Opacity="0.7"/>
+
+    <DropShadowEffect x:Key="CardShadow"
+                      Color="#000000"
+                      BlurRadius="12"
+                      ShadowDepth="2"
+                      Opacity="0.4"/>
+
+</ResourceDictionary>

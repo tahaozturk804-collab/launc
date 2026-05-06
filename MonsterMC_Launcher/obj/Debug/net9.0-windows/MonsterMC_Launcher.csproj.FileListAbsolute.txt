@@ -1,0 +1,34 @@
+C:\Users\oztur\Desktop\MonsterMC_Launcher\bin\Debug\net9.0-windows\MonsterMC_Launcher.exe
+C:\Users\oztur\Desktop\MonsterMC_Launcher\bin\Debug\net9.0-windows\MonsterMC_Launcher.deps.json
+C:\Users\oztur\Desktop\MonsterMC_Launcher\bin\Debug\net9.0-windows\MonsterMC_Launcher.runtimeconfig.json
+C:\Users\oztur\Desktop\MonsterMC_Launcher\bin\Debug\net9.0-windows\MonsterMC_Launcher.dll
+C:\Users\oztur\Desktop\MonsterMC_Launcher\bin\Debug\net9.0-windows\MonsterMC_Launcher.pdb
+C:\Users\oztur\Desktop\MonsterMC_Launcher\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher.csproj.AssemblyReference.cache
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Themes\Animations.baml
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Themes\Colors.baml
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Themes\Styles.baml
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\LoginWindow.baml
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\MainWindow.baml
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\ModManagerWindow.baml
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\SettingsWindow.baml
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\SetupWizardWindow (2).baml
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\App.baml
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\LoginWindow.g.cs
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\MainWindow.g.cs
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\ModManagerWindow.g.cs
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\SettingsWindow.g.cs
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\Views\SetupWizardWindow (2).g.cs
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher_MarkupCompile.cache
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher.g.resources
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher.AssemblyInfoInputs.cache
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher.AssemblyInfo.cs
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher.csproj.CoreCompileInputs.cache
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterM.8888D80F.Up2Date
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher.dll
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\refint\MonsterMC_Launcher.dll
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher.pdb
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\MonsterMC_Launcher.genruntimeconfig.cache
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\ref\MonsterMC_Launcher.dll

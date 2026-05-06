@@ -1,0 +1,20 @@
+﻿MonsterMC_Launcher
+
+
+winexe
+C#
+.cs
+C:\Users\oztur\Desktop\MonsterMC_Launcher\obj\Debug\net9.0-windows\
+MonsterMC
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WİNDOWS7_0_OR_GREATER
+C:\Users\oztur\Desktop\MonsterMC_Launcher\App.xaml
+8422913616
+
+18185215149
+2011040630514
+Themes\Animations.xaml;Themes\Colors.xaml;Themes\Styles.xaml;Views\LoginWindow.xaml;Views\MainWindow.xaml;Views\ModManagerWindow.xaml;Views\SettingsWindow.xaml;Views\SetupWizardWindow (2).xaml;
+
+False
+
